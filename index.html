@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Calculadora de IMC</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <div class="bg-orbs">
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+  </div>
+
+  <main class="container">
+
+    <header class="hero">
+      <span class="badge">Herramienta de salud</span>
+      <h1>Calculadora<br /><em>de IMC</em></h1>
+      <p class="subtitle">Conoce tu Índice de Masa Corporal y lo que significa para tu salud.</p>
+    </header>
+
+    <section class="card">
+
+      <div class="inputs-row">
+        <div class="field">
+          <label for="weight">Peso</label>
+          <div class="input-wrapper">
+            <input type="number" id="weight" placeholder="70" min="1" max="300" />
+            <span class="unit">kg</span>
+          </div>
+        </div>
+
+        <div class="divider-vertical"></div>
+
+        <div class="field">
+          <label for="height">Altura</label>
+          <div class="input-wrapper">
+            <input type="number" id="height" placeholder="175" min="50" max="250" />
+            <span class="unit">cm</span>
+          </div>
+        </div>
+      </div>
+
+      <button onclick="bmiCalculator()">Calcular IMC</button>
+
+      <div class="result-area">
+        <div class="result-number-wrapper">
+          <span class="result-label">Tu IMC es</span>
+          <span class="result-number" id="result-number">—</span>
+        </div>
+        <div class="result-message" id="result-text">
+          Introduce tu peso y altura para obtener el resultado.
+        </div>
+      </div>
+
+    </section>
+
+    <footer>
+      <p>Esta herramienta es orientativa y no sustituye el consejo médico profesional.</p>
+    </footer>
+
+  </main>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
